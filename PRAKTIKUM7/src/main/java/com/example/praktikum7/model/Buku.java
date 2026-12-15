@@ -7,7 +7,7 @@ public class Buku {
     private double harga;
     private int stok;
 
-    Buku(int bukuId, String judul, String penulis, double harga, int stok) {
+    public Buku(int bukuId, String judul, String penulis, double harga, int stok) {
         this.bukuId = bukuId;
         this.judul = judul;
         this.penulis = penulis;

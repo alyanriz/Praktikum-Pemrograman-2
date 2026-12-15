@@ -6,7 +6,7 @@ public class Pelanggan {
     private String email;
     private String telepon;
 
-    Pelanggan(int pelangganId, String nama, String email, String telepon) {
+    public Pelanggan(int pelangganId, String nama, String email, String telepon) {
         this.pelangganId = pelangganId;
         this.nama = nama;
         this.email = email;

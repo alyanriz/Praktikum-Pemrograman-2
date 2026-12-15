@@ -8,7 +8,7 @@ public class Penjualan {
     private Buku buku;
     private Pelanggan pelanggan;
 
-    Penjualan(int penjualanId, int jumlah, double totalHarga, String tanggal, Buku buku, Pelanggan pelanggan) {
+    public Penjualan(int penjualanId, int jumlah, double totalHarga, String tanggal, Buku buku, Pelanggan pelanggan) {
         this.penjualanId = penjualanId;
         this.jumlah = jumlah;
         this.totalHarga = totalHarga;

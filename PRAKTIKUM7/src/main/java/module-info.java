@@ -5,5 +5,6 @@ module com.example.praktikum7 {
 
 
     opens com.example.praktikum7 to javafx.fxml;
+    opens com.example.praktikum7.model to javafx.base;
     exports com.example.praktikum7;
 }
