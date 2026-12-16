@@ -357,7 +357,7 @@ public class Controller {
         Buku buku = cmbBuku.getValue();
         int jumlah = Integer.parseInt(tfJumlah.getText());
         double totalHarga = buku.getHarga() * jumlah;
-        String tanggal = dpTanggal.getValue().toString(); // otomatis format YYYY-MM-DD
+        String tanggal = dpTanggal.getValue().toString();
 
         Penjualan baru = new Penjualan(0, jumlah, totalHarga, tanggal, buku, pel);
         penjualanDAO.insert(baru);
