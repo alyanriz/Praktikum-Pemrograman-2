@@ -359,8 +359,8 @@ public class Controller {
         double totalHarga = buku.getHarga() * jumlah;
         String tanggal = dpTanggal.getValue().toString();
 
-        Penjualan baru = new Penjualan(0, jumlah, totalHarga, tanggal, buku, pel);
-        penjualanDAO.insert(baru);
+        Penjualan baru = new Penjualan(selectedPenjualan.getPenjualanId(), jumlah, totalHarga, tanggal, buku, pel);
+        penjualanDAO.update(baru);
 
         loadDataPenjualan();
         clearFormPenjualan();
@@ -368,7 +368,7 @@ public class Controller {
 
     @FXML
     private void handleDeletePenjualan() {
-        if (selectedBuku == null) {
+        if (selectedPenjualan == null) {
             showAlert("Peringatan", "Pilih data penjualan yang ingin dihapus!");
             return;
         }
